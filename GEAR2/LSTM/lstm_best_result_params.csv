@@ -1,0 +1,6 @@
+label_random_state, random_state,num_epochs, hidden_size,num_layers,batch_size,learning_rate,test_accuracy
+527,527,100,16,1,16,0.01,77.59
+527,42,50,16,1,16,0.01,81.03
+527,527,50,16,2,16,0.01,84.48
+527,527,100,16,2,16,0.01,84.48
+527,527,100,16,2,8,0.01,86.21
